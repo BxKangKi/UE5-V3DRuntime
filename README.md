@@ -115,9 +115,6 @@ On module startup, `Shaders/` is automatically mapped to `/V3D`. Include it in M
 | `V3D_ImpostorWPO_VS` / `V3D_ImpostorBillboardWPO` | Octahedral impostor billboard World Position Offset calculation |
 | `V3D_SampleImpostorArray_PS` | Hemi-octahedral impostor atlas array sampling |
 
-### 3. Default Material Paths
-- **Terrain Base Material**: `/Game/Resources/Materials/V3D/M_V3DTerrain.M_V3DTerrain` (resolved via `V3DTerrain::ResolveMaterial`)
-- **Impostor Base Material**: `/V3DRuntime/Materials/M_V3D_Impostor.M_V3D_Impostor` (resolved via `V3DImpostor::ResolveMaterial`)
 
 ## License
 
